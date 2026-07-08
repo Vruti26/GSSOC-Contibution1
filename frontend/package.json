@@ -1,4 +1,7 @@
+
 {
+  "@grpc/grpc-js": "^1.10.1",
+    "esbuild": "^0.25.0",
   "name": "careerpilot",
   "private": true,
   "version": "1.0.0",

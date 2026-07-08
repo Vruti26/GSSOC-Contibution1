@@ -3,7 +3,8 @@ import StockTicker from "./components/portfolio/templates/Finance_Corporate/Stoc
 import React, { useState, useEffect } from 'react';
 import Deployments from './pages/Deployments'
 import TemplateGallery from "./pages/TemplateGallery";
-
+// GSSoC '26 - ATS Optimization Module Import
+import ATSOptimizer from './pages/Ats_optimizer/ATSOptimizer';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { AuthProvider } from './context/AuthProvider';
@@ -161,7 +162,7 @@ function AppRoutes() {
         <Route path="/register" element={<PublicRoute><Register /></PublicRoute>} />
         <Route path="/auth/linkedin/callback" element={<LinkedInCallback />} />
         <Route path="/auth/openrouter/callback" element={<OpenRouterCallback />} />
-
+          
         {/* Legal Pages (Public) */}
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/about" element={<About />} />
@@ -190,8 +191,9 @@ function AppRoutes() {
         <Route path="/linkedin-optimizer" element={<ProtectedRoute><LinkedInOptimizer /></ProtectedRoute>} />
         <Route path="/deployments" element={<ProtectedRoute><Deployments /></ProtectedRoute>} />
         <Route path="/settings" element={<ProtectedRoute><Settings /></ProtectedRoute>} />
-
-        {/* Hub Routes */}
+      {/* GSSoC '26 - AI ATS Optimizer Route */}
+      <Route path="/ats-optimizer" element={<ATSOptimizer />} />
+      {/* Hub Routes */}
         <Route path="/hub/resume" element={<ProtectedRoute><ResumeHub /></ProtectedRoute>} />
         <Route path="/hub/jobs" element={<ProtectedRoute><JobsHub /></ProtectedRoute>} />
         <Route path="/hub/portfolio" element={<ProtectedRoute><PortfolioHub /></ProtectedRoute>} />
